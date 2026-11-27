@@ -2,7 +2,7 @@
   <testsuite description="Tests for verifying the company resource policy" name="CompanyTestSuite" file="suite_test.yaml" errors="0" failures="4" skipped="0" tests="4">
     <properties></properties>
     <testcase file="suite_test.yaml" classname="admin.company.create" name="Company Test 1">
-      <failure type="RESULT_FAILED" message="Effect expectation unsatisfied">
+      <failure type="RESULT_FAILED" message="Expected EFFECT_DENY, got EFFECT_ALLOW">
         <actual>EFFECT_ALLOW</actual>
         <expected>EFFECT_DENY</expected>
       </failure>
@@ -13,7 +13,7 @@
       </properties>
     </testcase>
     <testcase file="suite_test.yaml" classname="admin.company.read" name="Company Test 1">
-      <failure type="RESULT_FAILED" message="Effect expectation unsatisfied">
+      <failure type="RESULT_FAILED" message="Expected EFFECT_DENY, got EFFECT_ALLOW">
         <actual>EFFECT_ALLOW</actual>
         <expected>EFFECT_DENY</expected>
       </failure>
@@ -24,7 +24,7 @@
       </properties>
     </testcase>
     <testcase file="suite_test.yaml" classname="user.company.create" name="Company Test 2">
-      <failure type="RESULT_FAILED" message="Effect expectation unsatisfied">
+      <failure type="RESULT_FAILED" message="Expected EFFECT_DENY, got EFFECT_ALLOW">
         <actual>EFFECT_ALLOW</actual>
         <expected>EFFECT_DENY</expected>
       </failure>
@@ -35,7 +35,7 @@
       </properties>
     </testcase>
     <testcase file="suite_test.yaml" classname="user.company.read" name="Company Test 2">
-      <failure type="RESULT_FAILED" message="Effect expectation unsatisfied">
+      <failure type="RESULT_FAILED" message="Expected EFFECT_DENY, got EFFECT_ALLOW">
         <actual>EFFECT_ALLOW</actual>
         <expected>EFFECT_DENY</expected>
       </failure>

@@ -120,7 +120,7 @@ func processTestCases(s *policyv1.TestResults_Suite) ([]testCase, Summary, error
 						if f := a.Details.GetFailure(); f != nil {
 							testCase.Failure = &failure{
 								Type:     a.Details.Result.String(),
-								Message:  "Effect expectation unsatisfied",
+								Message:  fmt.Sprintf("Expected %s, got %s", f.Expected.String(), f.Actual.String()),
 								Actual:   f.Actual.String(),
 								Expected: f.Expected.String(),
 							}
