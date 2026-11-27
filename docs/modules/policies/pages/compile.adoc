@@ -20,6 +20,8 @@ docker run -i -t -v /path/to/policy/dir:/policies {app-docker-img} compile /poli
 
 You can write optional tests for policies and run them as part of the compilation stage to make sure that the policies do exactly what you expect.
 
+Use `cerbos compile --test-output=junit` to generate a JUnit XML report for CI. When a test fails an authorization effect assertion, the failure message includes the expected and actual effects.
+
 Tests are defined using the familiar YAML format as well. A test file must have `_test` suffix in the name and one of the following file extensions: `yaml`, `yml`, or `json`. For example, `album_test.yml`, `album_test.yaml` or `album_test.json`.
 
 .Test suite definition

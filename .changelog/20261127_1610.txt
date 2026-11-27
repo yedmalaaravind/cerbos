@@ -1,0 +1,3 @@
+type:fix
+Show authorization effects in JUnit failure messages
+JUnit reports now include the expected and actual authorization effects in the failure message so CI tools can display them directly.
